@@ -5,7 +5,7 @@
 With `uv` installed, run this command from the repository root:
 
 ```sh
-uv run python Lesson_1/scikit-learn/training.py
+uv run python Lesson_1/scikit-learn/linear_regression.py
 ```
 
 `uv` sets up the project environment and installs the dependencies as needed.
